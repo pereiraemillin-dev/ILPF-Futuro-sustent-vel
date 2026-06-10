@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ILPF - Integração Lavoura, Pecuária e Floresta</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1>Sistema ILPF</h1>
+            <p>Sustentabilidade, produtividade e rentabilidade no mesmo campo.</p>
+        </div>
+    </header>
+
+    <main class="container">
+        <section class="intro">
+            <h2>O que é a ILPF?</h2>
+            <p>A <strong>Integração Lavoura-Pecuária-Floresta (ILPF)</strong> é uma estratégia de produção que une diferentes sistemas produtivos agrícolas, pecuários e florestais em uma mesma área. Essa rotação ou consórcio otimiza o uso da terra e gera benefícios mútuos para o solo e para o produtor.</p>
+        </section>
+
+        <section class="tabs-section">
+            <h2>Pilares do Sistema</h2>
+            <div class="tabs">
+                <button class="tab-btn active" onclick="openTab('lavoura')">Lavoura</button>
+                <button class="tab-btn" onclick="openTab('pecuaria')">Pecuária</button>
+                <button class="tab-btn" onclick="openTab('floresta')">Floresta</button>
+            </div>
+
+            <div id="lavoura" class="tab-content active">
+                <h3>Componente Agrícola</h3>
+                <p>A inclusão de lavouras ajuda na recuperação de pastagens degradadas. Culturas como milho ou soja deixam matéria orgânica e ajudam na fixação de nutrientes no solo para as próximas etapas.</p>
+            </div>
+
+            <div id="pecuaria" class="tab-content">
+                <h3>Componente Pecuário</h3>
+                <p>O gado se beneficia das pastagens formadas após a colheita da lavoura. A presença das árvores (em sistemas silvipastoris) proporciona conforto térmico, aumentando o bem-estar animal e a produtividade de carne e leite.</p>
+            </div>
+
+            <div id="floresta" class="tab-content">
+                <h3>Componente Florestal</h3>
+                <p>O plantio de árvores (como eucalipto ou espécies nativas) enriquece o solo, diminui a erosão e atua como uma "poupança verde", fornecendo madeira e biomassa a médio e longo prazo.</p>
+            </div>
+        </section>
+
+        <section class="benefits">
+            <h2>Principais Vantagens</h2>
+            <ul>
+                <li><strong>Sustentabilidade:</strong> Reduz a emissão de gases do efeito estufa e sequestra carbono.</li>
+                <li><strong>Diversificação:</strong> Protege o produtor contra variações de preço, com fontes de renda distintas.</li>
+                <li><strong>Solo Rico:</strong> Aumenta a biodiversidade e a ciclagem de nutrientes.</li>
+            </ul>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 - Projeto Web sobre ILPF. Todos os direitos reservados.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
