@@ -1,0 +1,17 @@
+function openTab(tabName) {
+    // Esconde todos os conteúdos
+    var contents = document.getElementsByClassName("tab-content");
+    for (var i = 0; i < contents.length; i++) {
+        contents[i].classList.remove("active");
+    }
+
+    // Remove a classe active de todos os botões
+    var buttons = document.getElementsByClassName("tab-btn");
+    for (var i = 0; i < buttons.length; i++) {
+        buttons[i].classList.remove("active");
+    }
+
+    // Mostra o conteúdo da aba clicada e ativa o botão correspondente
+    document.getElementById(tabName).classList.add("active");
+    event.currentTarget.classList.add("active");
+}
